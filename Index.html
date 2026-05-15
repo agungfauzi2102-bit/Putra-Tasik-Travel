@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzi Putra Tasik Trans - Layanan Travel 24 Jam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #003366 0%, #006699 100%);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-top: 5px;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #006699;
+            box-shadow: 0 0 5px rgba(0, 102, 153, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="bg-blue-900 text-white p-2 rounded-lg font-bold text-xl mr-2">FPT</div>
+                <h1 class="font-bold text-xl text-blue-900 leading-tight">Fauzi Putra<br><span class="text-sm font-normal">Tasik Trans</span></h1>
+            </div>
+            <div class="hidden md:flex space-x-6 font-medium">
+                <a href="#home" class="hover:text-blue-600">Beranda</a>
+                <a href="#rute" class="hover:text-blue-600">Rute</a>
+                <a href="#layanan" class="hover:text-blue-600">Layanan</a>
+                <a href="#booking" class="bg-blue-600 text-white px-4 py-2 rounded-full hover:bg-blue-700 transition">Pesan Sekarang</a>
+            </div>
+            <button class="md:hidden text-2xl" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-16">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Travel Door to Door 24 Jam Siap Melayani Anda</h2>
+                <p class="text-lg mb-8 opacity-90">Solusi perjalanan nyaman dan aman dari Karangnunggal, Tasikmalaya menuju Jabodetabek dan sekitarnya. Kami jemput di depan pintu, kami antar sampai tujuan.</p>
+                <div class="flex space-x-4">
+                    <a href="#booking" class="bg-yellow-500 text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-yellow-400 transition shadow-lg">Booking Kursi</a>
+                    <a href="https://wa.me/6285147753300" class="bg-green-500 text-white px-8 py-3 rounded-lg font-bold hover:bg-green-400 transition shadow-lg flex items-center">
+                        <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat Admin
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <!-- Poster Uploaded by User Representation -->
+                <div class="relative bg-white p-2 rounded-xl shadow-2xl transform rotate-2">
+                    <img src="1778086960827.png" alt="Poster Fauzi Putra Tasik Trans" class="rounded-lg max-w-full h-auto border-4 border-blue-900 shadow-inner" onerror="this.src='https://via.placeholder.com/400x600?text=Fauzi+Putra+Tasik+Trans'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats/Quick Info -->
+    <div class="bg-white py-8 shadow-sm">
+        <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+                <i class="fas fa-clock text-blue-600 text-3xl mb-2"></i>
+                <h4 class="font-bold">24 Jam</h4>
+                <p class="text-sm text-gray-500">Layanan Non-stop</p>
+            </div>
+            <div>
+                <i class="fas fa-route text-blue-600 text-3xl mb-2"></i>
+                <h4 class="font-bold">Rute Luas</h4>
+                <p class="text-sm text-gray-500">Jawa Tengah & Timur</p>
+            </div>
+            <div>
+                <i class="fas fa-shield-alt text-blue-600 text-3xl mb-2"></i>
+                <h4 class="font-bold">Aman & Nyaman</h4>
+                <p class="text-sm text-gray-500">Armada Terawat</p>
+            </div>
+            <div>
+                <i class="fas fa-shipping-fast text-blue-600 text-3xl mb-2"></i>
+                <h4 class="font-bold">Kirim Paket</h4>
+                <p class="text-sm text-gray-500">Sesuai Rute</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rute Utama Section -->
+    <section id="rute" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-12 text-blue-900 underline decoration-yellow-500 decoration-4 underline-offset-8">Rute Utama Kami</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-600 card-hover">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marked-alt text-blue-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Jalur Utama 1</h4>
+                    <ul class="text-gray-600 space-y-2">
+                        <li>Karangnunggal</li>
+                        <li>Tasikmalaya</li>
+                        <li>Singaparna</li>
+                        <li>Garut</li>
+                        <li>Bandung</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-yellow-500 card-hover">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-city text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Jalur Metropolitan</h4>
+                    <ul class="text-gray-600 space-y-2">
+                        <li>Jakarta</li>
+                        <li>Jabodetabek</li>
+                        <li>Serang</li>
+                        <li>Banten</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-600 card-hover">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-expand-arrows-alt text-blue-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Layanan Lintas</h4>
+                    <ul class="text-gray-600 space-y-2">
+                        <li>Luar Kota Lintas Jawa</li>
+                        <li>Jawa Tengah</li>
+                        <li>Jawa Timur</li>
+                        <li>Bandara Soekarno-Hatta</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Lainnya -->
+    <section id="layanan" class="py-16 bg-blue-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 pr-0 md:pr-10">
+                    <h3 class="text-3xl font-bold mb-6">Menerima Carter & Drop</h3>
+                    <p class="mb-6 opacity-80 text-lg">Selain rute reguler, kami menyediakan layanan carter satu unit mobil untuk kebutuhan keluarga, rombongan, atau dinas. Melayani drop dalam dan luar kota dengan harga yang kompetitif.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-400 mr-3 text-xl"></i>
+                            <span>Titipan Paket Kilat Sesuai Rute</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-400 mr-3 text-xl"></i>
+                            <span>Antar Jemput Bandara Soetta</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-400 mr-3 text-xl"></i>
+                            <span>Driver Berpengalaman (Fauzi)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-blue-800 p-6 rounded-xl">
+                        <i class="fas fa-box-open text-3xl mb-4 text-yellow-500"></i>
+                        <h4 class="font-bold text-lg mb-2">Titipan Paket</h4>
+                        <p class="text-sm opacity-70">Kirim barang lebih cepat sampai tujuan sesuai jadwal keberangkatan armada kami.</p>
+                    </div>
+                    <div class="bg-blue-800 p-6 rounded-xl">
+                        <i class="fas fa-car-side text-3xl mb-4 text-yellow-500"></i>
+                        <h4 class="font-bold text-lg mb-2">Carter Mobil</h4>
+                        <p class="text-sm opacity-70">Privasi lebih terjaga dan bebas menentukan waktu keberangkatan sendiri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                <div class="bg-blue-600 text-white px-8 py-6 text-center">
+                    <h3 class="text-2xl font-bold">Formulir Pemesanan</h3>
+                    <p class="opacity-80">Isi data di bawah untuk penjadwalan keberangkatan</p>
+                </div>
+                <form id="travelForm" class="p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Nama -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700">Nama Lengkap</label>
+                            <input type="text" id="nama" class="form-input" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <!-- No HP -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700">Nomor HP / WhatsApp</label>
+                            <input type="tel" id="hp" class="form-input" placeholder="0812xxxx" required>
+                        </div>
+                        <!-- Tanggal -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700">Tanggal Keberangkatan</label>
+                            <input type="date" id="tanggal" class="form-input" required>
+                        </div>
+                        <!-- Jam -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700">Jam Keberangkatan</label>
+                            <select id="jam" class="form-input" required>
+                                <option value="">Pilih Jam</option>
+                                <option value="Pagi (08:00 - 10:00)">Pagi (08:00 - 10:00)</option>
+                                <option value="Siang (13:00 - 15:00)">Siang (13:00 - 15:00)</option>
+                                <option value="Sore (17:00 - 19:00)">Sore (17:00 - 19:00)</option>
+                                <option value="Malam (21:00 - 23:00)">Malam (21:00 - 23:00)</option>
+                            </select>
+                        </div>
+                        <!-- Jumlah Orang -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700">Jumlah Penumpang (Kursi)</label>
+                            <input type="number" id="jumlah" min="1" class="form-input" value="1" required>
+                        </div>
+                        <!-- Layanan -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700">Jenis Layanan</label>
+                            <select id="layanan_tipe" class="form-input" required>
+                                <option value="Travel Reguler">Travel Reguler</option>
+                                <option value="Carter / Drop">Carter / Drop</option>
+                                <option value="Titipan Paket">Titipan Paket</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mt-6">
+                        <label class="block text-sm font-semibold text-gray-700">Titik Jemput (Alamat Detail)</label>
+                        <textarea id="titik_jemput" class="form-input h-24" placeholder="Contoh: Jl. Raya Karangnunggal No. 10, Samping Indomaret" required></textarea>
+                    </div>
+
+                    <div class="mt-6">
+                        <label class="block text-sm font-semibold text-gray-700">Tujuan Jemput/Antar</label>
+                        <textarea id="tujuan_jemput" class="form-input h-24" placeholder="Contoh: Bandara Soekarno Hatta Terminal 3 atau Alamat di Jakarta" required></textarea>
+                    </div>
+
+                    <div class="mt-10">
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-xl transition text-lg shadow-lg flex items-center justify-center">
+                            <i class="fab fa-whatsapp mr-3 text-2xl"></i> Kirim Pesanan ke WhatsApp
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Fauzi Putra Tasik Trans</h4>
+                    <p class="opacity-70 mb-4 text-sm">Layanan transportasi terpercaya dengan mengutamakan keselamatan dan kenyamanan penumpang. Door to door service 24 jam.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/agungfauzi85" class="bg-blue-800 p-2 rounded-full hover:bg-blue-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/6285147753300" class="bg-green-800 p-2 rounded-full hover:bg-green-700 transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="opacity-70 space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-blue-400">Beranda</a></li>
+                        <li><a href="#rute" class="hover:text-blue-400">Rute Perjalanan</a></li>
+                        <li><a href="#layanan" class="hover:text-blue-400">Carter & Drop</a></li>
+                        <li><a href="#booking" class="hover:text-blue-400">Pesan Sekarang</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Kontak Info</h4>
+                    <p class="opacity-70 text-sm mb-2"><i class="fas fa-phone mr-2"></i> WA: 085147753300</p>
+                    <p class="opacity-70 text-sm mb-2"><i class="fab fa-instagram mr-2"></i> @agungfauzi85</p>
+                    <p class="opacity-70 text-sm mb-2"><i class="fas fa-user-tie mr-2"></i> Driver Utama: Fauzi</p>
+                    <p class="opacity-70 text-sm"><i class="fas fa-map-marker-alt mr-2"></i> Tasikmalaya, Jawa Barat</p>
+                </div>
+            </div>
+            <hr class="border-gray-800 my-8">
+            <div class="text-center opacity-50 text-xs">
+                <p>&copy; 2024 Fauzi Putra Tasik Trans. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // WhatsApp Integration Logic
+        document.getElementById('travelForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Ambil data dari form
+            const nama = document.getElementById('nama').value;
+            const hp = document.getElementById('hp').value;
+            const tanggal = document.getElementById('tanggal').value;
+            const jam = document.getElementById('jam').value;
+            const jumlah = document.getElementById('jumlah').value;
+            const tipe = document.getElementById('layanan_tipe').value;
+            const titik = document.getElementById('titik_jemput').value;
+            const tujuan = document.getElementById('tujuan_jemput').value;
+
+            // Buat format pesan
+            const message = `*HALO FAUZI PUTRA TASIK TRANS*%0A` +
+                            `----------------------------------%0A` +
+                            `*Booking Tiket / Layanan*%0A` +
+                            `----------------------------------%0A` +
+                            `*Nama:* ${nama}%0A` +
+                            `*No HP:* ${hp}%0A` +
+                            `*Tgl Berangkat:* ${tanggal}%0A` +
+                            `*Jam Berangkat:* ${jam}%0A` +
+                            `*Jumlah Orang:* ${jumlah} Kursi%0A` +
+                            `*Jenis Layanan:* ${tipe}%0A` +
+                            `*Titik Jemput:* ${titik}%0A` +
+                            `*Tujuan:* ${tujuan}%0A` +
+                            `----------------------------------%0A` +
+                            `Mohon diproses segera, terima kasih.`;
+
+            // WhatsApp link
+            const waNumber = "6285147753300";
+            const waUrl = `https://wa.me/${waNumber}?text=${message}`;
+
+            // Buka di tab baru
+            window.open(waUrl, '_blank');
+        });
+
+        // Mobile Menu Toggle Simple
+        document.getElementById('mobileMenuBtn').onclick = function() {
+            const nav = document.querySelector('.md\\:flex');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+            nav.classList.toggle('flex-col');
+            nav.classList.toggle('absolute');
+            nav.classList.toggle('top-16');
+            nav.classList.toggle('left-0');
+            nav.classList.toggle('w-full');
+            nav.classList.toggle('bg-white');
+            nav.classList.toggle('p-4');
+            nav.classList.toggle('shadow-lg');
+        };
+    </script>
+</body>
+</html>
